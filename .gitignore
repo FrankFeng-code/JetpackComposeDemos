@@ -1,0 +1,62 @@
+# Gradle
+.gradle/
+gradle-app.setting
+
+# Gradle Wrapper
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Android
+*.apk
+*.ap_
+*.dex
+*.class
+*.log
+*.apk
+*.ap_
+build/
+
+# Local configuration
+local.properties
+gradle.properties.local
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Android Studio
+*.jks
+*.keystore
+*.jks
+captures/
+output.json
+
+# Compose
+compose_compiler_report/
+
+# Kotlin
+*.kotlin_module
+build/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Test reports
+**/build/reports/
+**/build/test-results/
+
+# Navigation args (generated)
+**/build/generated/
